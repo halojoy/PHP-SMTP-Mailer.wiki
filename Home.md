@@ -1,4 +1,5 @@
 Welcome to the PHP-SMTP-Mailer wiki!
+
 `<?php
 
 require 'src/PhpImap/Mailbox.php';
