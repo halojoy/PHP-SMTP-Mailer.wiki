@@ -6,11 +6,8 @@ Welcome to the PHP-SMTP-Mailer wiki!
 require 'src/PhpImap/Mailbox.php';
 
 $hoststring = '{imap.gmail.com:993/imap/ssl/novalidate-cert}INBOX';
-
 $username   = 'halojoy@gmail.com';
-
 $password   = 'K7meRZ^}6s';
-
 $attachdir  = 'attachments';
 
 // Construct the $mailbox handle
