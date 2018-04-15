@@ -1,6 +1,7 @@
 Welcome to the PHP-SMTP-Mailer wiki!
 
-`<?php
+```php
+<?php
 
 require 'src/PhpImap/Mailbox.php';
 
@@ -55,4 +56,4 @@ foreach($mailsIds as $num) {
 }
 
 $mailbox->disconnect();
-`
+```
